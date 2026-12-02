@@ -197,5 +197,5 @@ _G.FishItConfig = {
     ["Always Bright"] = false,           -- Bright lighting with less fog.
 }
     
-script_key = "YOUR KEY"
+script_key = "premium_c883499c2d4d02f0cae7f8a0a43dd897"
 loadstring(game:HttpGet("https://limbohub.web.id/hub/kaitunfishit.lua"))()
