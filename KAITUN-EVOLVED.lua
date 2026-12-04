@@ -108,7 +108,7 @@ _G.FishItConfig = {
 
     ["Auto Trade"] = {
         ["Enabled"] = true,             -- Send selected items to whitelisted usernames.
-        ["Whitelist Username"] = { "shop_a3rf", "evolved_a3rf", "none" }, -- Roblox usernames; empty sends no offers.
+        ["Whitelist Username"] = { "shop_a3rf", "evolved_a3rf", "tccevolved_a3rf" }, -- Roblox usernames; empty sends no offers.
         ["Category Fish"] = { "Secret", "Mythic", "Forgotten" },-- Fish tiers, combined with Fish Name matches.
         ["Fish Name"] = {},             -- Names or { Name = "Deepsea Monster Axolotl", "Sea Eater", "Fluorivane" Variant = "None" }.
         ["Item Name"] = {
