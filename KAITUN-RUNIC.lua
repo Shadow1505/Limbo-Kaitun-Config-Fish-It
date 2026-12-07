@@ -18,7 +18,7 @@ _G.FishItConfig = {
 
     ["Selling"] = {
         ["Auto Sell"] = true,           -- Sell at the count limit or near full capacity.
-        ["Auto Sell Threshold"] = "Legendary", -- Sell up to: "Legendary", "Mythic", or "Secret".
+        ["Auto Sell Threshold"] = "Mythic", -- Sell up to: "Legendary", "Mythic", or "Secret".
         ["Auto Sell Count"] = 222,      -- Fish count, not seconds.
         -- Favorites stay protected; pending quest fish can delay selling.
     },
@@ -81,7 +81,7 @@ _G.FishItConfig = {
         ["Auto Use"] = true,           -- Place the first selected totem.
         ["Auto Buy"] = true,           -- Restock to Quantity; requires Auto Use.
         ["Totem List"] = { "Luck Totem", "None" }, -- Place first entry; restock all entries.
-        ["Quantity"] = 10,               -- Stock target per totem.
+        ["Quantity"] = 3,               -- Stock target per totem.
         ["Minimum Rod"] = "Ghostfinn Rod", -- Requires this exact rod in inventory.
         -- Shop: "Luck Totem", "Shiny Totem", "Mutation Totem".
         -- Empty: place Luck Totem; buy nothing.
@@ -184,12 +184,12 @@ _G.FishItConfig = {
 
     ["Potato FPS Boost"] = {
         ["Enabled"] = true,             -- Apply the selected graphics mode.
-        ["Mode"] = "Smooth",           -- "Smooth" or "Aggressive".
+        ["Mode"] = "Aggressive",           -- "Smooth" or "Aggressive".
     },
 
     ["FPS Cap"] = {
         ["Enabled"] = true,             -- Enable the FPS limit.
-        ["Value"] = 30,                 -- 8, 15, 30, 60, 120, 240 FPS; default 60.
+        ["Value"] = 15,                 -- 8, 15, 30, 60, 120, 240 FPS; default 60.
     },
 
     ["Hide Other Player"] = true,    -- Hide other players on this client.
