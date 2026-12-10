@@ -155,8 +155,8 @@ _G.FishItConfig = {
 
     ["WebHook"] = {
         ["Auto Sending"] = true,        -- Send personal fish/item/quest-rod notifications.
-        ["Link Webhook"] = "https://discord.com/api/webhooks/1575298939773657088/G6DA_fTOjy199Vb1nlsifW3CSjnYOP947LDn5iXMsmORrS8Am52qPCZVuaQ-JWnTQCtS",               -- Your Discord webhook URL.
-        ["Link Webhook Quest Complete"] = "https://discord.com/api/webhooks/1575298939773657088/G6DA_fTOjy199Vb1nlsifW3CSjnYOP947LDn5iXMsmORrS8Am52qPCZVuaQ-JWnTQCtS", -- Quest-rod URL; blank uses Link Webhook.
+        ["Link Webhook"] = "https://discord.com/api/webhooks/1579665011377446933/1B4EvtARp5HNk5SNdlb9zH1eP3JxlDw5PuAgCJLo3rWPxAPtKLChHlxSVLO9FjyLdG_Y",               -- Your Discord webhook URL.
+        ["Link Webhook Quest Complete"] = "none", -- Quest-rod URL; blank uses Link Webhook.
         ["Tiers"] = {
             "Secret",
             "Forgotten",
