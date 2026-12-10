@@ -30,8 +30,8 @@ _G.FishItConfig = {
 
     ["Quest"] = {
         ["Auto Ghostfinn Rod"] = true,  -- Deep Sea: Treasure Room and Sisyphus Statue.
-        ["Auto Element Rod"] = true,    -- Fish Ancient Jungle and Sacred Temple objectives.
-        ["Auto Element Ruin"] = false,   -- Fish Ancient Ruin after Jungle and Ruin sacrifices.
+        ["Auto Element Rod"] = false,    -- Fish Ancient Jungle and Sacred Temple objectives.
+        ["Auto Element Ruin"] = true,   -- Fish Ancient Ruin after Jungle and Ruin sacrifices.
         -- Ruin Secret catches also count toward Sacred Temple.
         ["Auto Diamond Rod"] = false,    -- Complete Diamond Researcher and claim Diamond Rod.
         ["Auto Pickaxe"] = false,        -- Obtain Hank's Diary; requires Diamond Rod.
@@ -108,7 +108,7 @@ _G.FishItConfig = {
 
     ["Auto Trade"] = {
         ["Enabled"] = true,             -- Send selected items to whitelisted usernames.
-        ["Whitelist Username"] = { "shop_a3rf", "bahanruin", "mitos_a31" }, -- Roblox usernames; empty sends no offers.
+        ["Whitelist Username"] = { "shop_a3rf", "none", "none" }, -- Roblox usernames; empty sends no offers.
         ["Category Fish"] = { "Secret", "Forgotten" },-- Fish tiers, combined with Fish Name matches.
         ["Fish Name"] = {},             -- Names or { Name = "None", Variant = "None" }.
         ["Item Name"] = {
@@ -155,8 +155,8 @@ _G.FishItConfig = {
 
     ["WebHook"] = {
         ["Auto Sending"] = true,        -- Send personal fish/item/quest-rod notifications.
-        ["Link Webhook"] = "https://discord.com/api/webhooks/1575298939773657088/G6DA_fTOjy199Vb1nlsifW3CSjnYOP947LDn5iXMsmORrS8Am52qPCZVuaQ-JWnTQCtS",               -- Your Discord webhook URL.
-        ["Link Webhook Quest Complete"] = "https://discord.com/api/webhooks/1575298387996049429/RJe656ZyRLSIw4LpM8Ged3Mx9eZ0Xya83XTRkVgdBWoOcCpiRCIaw1czjJszHKcVs-3c", -- Quest-rod URL; blank uses Link Webhook.
+        ["Link Webhook"] = "https://discord.com/api/webhooks/1579665011377446933/1B4EvtARp5HNk5SNdlb9zH1eP3JxlDw5PuAgCJLo3rWPxAPtKLChHlxSVLO9FjyLdG_Y",               -- Your Discord webhook URL.
+        ["Link Webhook Quest Complete"] = "https://discord.com/api/webhooks/1580623229414801599/HRlF5RRIXPVseVZPIEI0cYL_U8-kHxmOevJhrq_7f_u1OqV5HTSz9ueK-BLa1OwElkWH", -- Quest-rod URL; blank uses Link Webhook.
         ["Tiers"] = {
             "Secret",
             "Forgotten",
