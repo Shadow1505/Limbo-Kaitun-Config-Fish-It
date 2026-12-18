@@ -18,7 +18,7 @@ _G.FishItConfig = {
 
     ["Selling"] = {
         ["Auto Sell"] = true,           -- Sell at the count limit or near full capacity.
-        ["Auto Sell Threshold"] = "Legendary", -- Sell up to: "Legendary", "Mythic", or "Secret".
+        ["Auto Sell Threshold"] = "Mythic", -- Sell up to: "Legendary", "Mythic", or "Secret".
         ["Auto Sell Count"] = 222,      -- Fish count, not seconds.
         -- Favorites stay protected; pending quest fish can delay selling.
     },
@@ -108,8 +108,8 @@ _G.FishItConfig = {
 
     ["Auto Trade"] = {
         ["Enabled"] = true,             -- Send selected items to whitelisted usernames.
-        ["Whitelist Username"] = { "shop_a3rf", "evolved_a3rf", "tccevolved_a3rf", "Tccmitos_1", "Tccmitos_2", "Tccmitos_3", "Tccmitos_4", "Tccmitos_5" }, -- Roblox usernames; empty sends no offers.
-        ["Category Fish"] = { "Secret", "Mythic", "Forgotten" },-- Fish tiers, combined with Fish Name matches.
+        ["Whitelist Username"] = { "None", "None", "tccevolved_a3rf", -- Roblox usernames; empty sends no offers.
+        ["Category Fish"] = { "Secret", "None", "Forgotten" },-- Fish tiers, combined with Fish Name matches.
         ["Fish Name"] = {},             -- Names or { Name = "Deepsea Monster Axolotl", "Sea Eater", "Fluorivane" Variant = "None" }.
         ["Item Name"] = {
             "None",
@@ -189,7 +189,7 @@ _G.FishItConfig = {
 
     ["FPS Cap"] = {
         ["Enabled"] = true,             -- Enable the FPS limit.
-        ["Value"] = 30,                 -- 8, 15, 30, 60, 120, 240 FPS; default 60.
+        ["Value"] = 15,                 -- 8, 15, 30, 60, 120, 240 FPS; default 60.
     },
 
     ["Hide Other Player"] = true,    -- Hide other players on this client.
