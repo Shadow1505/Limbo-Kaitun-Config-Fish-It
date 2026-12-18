@@ -189,7 +189,7 @@ _G.FishItConfig = {
 
     ["FPS Cap"] = {
         ["Enabled"] = true,             -- Enable the FPS limit.
-        ["Value"] = 30,                 -- 8, 15, 30, 60, 120, 240 FPS; default 60.
+        ["Value"] = 15,                 -- 8, 15, 30, 60, 120, 240 FPS; default 60.
     },
 
     ["Hide Other Player"] = true,    -- Hide other players on this client.
